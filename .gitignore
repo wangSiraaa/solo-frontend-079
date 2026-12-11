@@ -1,0 +1,22 @@
+# 依赖与临时产物
+node_modules/
+npm-debug.log*
+yarn-error.log*
+.pnpm-store/
+
+# 构建/测试产物
+dist/
+build/
+coverage/
+test-results/
+playwright-report/
+*.tsbuildinfo
+
+# 临时缓存与转储
+.cache/
+.tmp/
+.temp/
+*.log
+*.heapsnapshot
+*.cpuprofile
+.DS_Store

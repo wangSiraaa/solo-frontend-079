@@ -1,0 +1,14 @@
+{
+  "name": "ancient-scroll-review",
+  "version": "1.0.0",
+  "private": true,
+  "description": "单机版古画长卷审阅系统与借展审批台",
+  "type": "module",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node server/index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

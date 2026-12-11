@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>馆藏古画长卷审阅 · 借展审批</title>
+<meta name="description" content="馆藏书画高清长卷流畅拖放缩放与病害回溯，满帧滑行且落点分毫不差。" />
+<link rel="stylesheet" href="/css/app.css" />
+</head>
+<body>
+<div id="app" data-route="home">
+  <header class="topbar">
+    <div class="brand">
+      <span class="seal">鉴</span>
+      <div class="brand-text">
+        <h1>馆藏古画长卷审阅</h1>
+        <p>高清影像 · 病害回溯 · 借展审批</p>
+      </div>
+    </div>
+    <nav class="topnav" aria-label="主导航">
+      <a href="#/" data-nav="home" class="active">馆藏目录</a>
+      <a href="#/review" data-nav="review">长卷审阅</a>
+      <a href="#/approval" data-nav="approval">借展审批</a>
+    </nav>
+  </header>
+
+  <main id="view" class="view" role="main"></main>
+
+  <div id="loading-overlay" class="loading-overlay" hidden>
+    <div class="loading-card">
+      <div class="spinner" aria-hidden="true"></div>
+      <p id="loading-text">正在拆包载入长卷…</p>
+    </div>
+  </div>
+
+  <div id="toast-host" class="toast-host" aria-live="polite"></div>
+</div>
+
+<!-- 首页仅需目录数据；审阅/审批组件按路由动态拆包载入 -->
+<script type="module" src="/js/main.js"></script>
+</body>
+</html>
